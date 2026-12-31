@@ -2,34 +2,34 @@
   "schemaVersion": 1,
   "channels": {
     "stable": {
-      "version": "2.5.3",
+      "version": "2.6.0",
       "channel": "stable",
-      "devCycle": 3,
+      "devCycle": 6,
       "devIteration": 0,
-      "releaseUrl": "https://github.com/TavernAI/TavernAI/releases/tag/v2.5.3",
-      "notes": "TavernAI 2.5.3 stable release.",
+      "releaseUrl": "https://github.com/TavernAI/TavernAI/releases/tag/v2.6.0",
+      "notes": "TavernAI 2.6.0 stable release.",
       "assets": {
         "win-x64-standard": {
-          "url": "https://github.com/TavernAI/TavernAI/releases/download/v2.5.3/TavernAI-v2.5.3-win-x64.zip"
+          "url": "https://github.com/TavernAI/TavernAI/releases/download/v2.6.0/TavernAI-v2.6.0-win-x64.zip"
         },
         "linux-x64-standard": {
-          "url": "https://github.com/TavernAI/TavernAI/releases/download/v2.5.3/TavernAI-v2.5.3-linux-x64.tar.gz"
+          "url": "https://github.com/TavernAI/TavernAI/releases/download/v2.6.0/TavernAI-v2.6.0-linux-x64.tar.gz"
         }
       }
     },
     "dev": {
-      "version": "2.5.3",
+      "version": "2.6.0",
       "channel": "stable",
-      "devCycle": 3,
+      "devCycle": 6,
       "devIteration": 0,
-      "releaseUrl": "https://github.com/TavernAI/TavernAI/releases/tag/v2.5.3",
-      "notes": "TavernAI 2.5.3 stable release.",
+      "releaseUrl": "https://github.com/TavernAI/TavernAI/releases/tag/v2.6.0",
+      "notes": "TavernAI 2.6.0 stable release.",
       "assets": {
         "win-x64-standard": {
-          "url": "https://github.com/TavernAI/TavernAI/releases/download/v2.5.3/TavernAI-v2.5.3-win-x64.zip"
+          "url": "https://github.com/TavernAI/TavernAI/releases/download/v2.6.0/TavernAI-v2.6.0-win-x64.zip"
         },
         "linux-x64-standard": {
-          "url": "https://github.com/TavernAI/TavernAI/releases/download/v2.5.3/TavernAI-v2.5.3-linux-x64.tar.gz"
+          "url": "https://github.com/TavernAI/TavernAI/releases/download/v2.6.0/TavernAI-v2.6.0-linux-x64.tar.gz"
         }
       }
     }
